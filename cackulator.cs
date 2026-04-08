@@ -9,4 +9,13 @@ class calculator
 	 
 	 console.writeLine("/n tekan sembarang untuk keluar");
 	 console.Readkey();
+ }
+ static int Penambahan(int a, int b)
+ {
+	 return a+b:
+ }
+ static int Pengurangan(int a,int b)
+ {
+	 return a-b;
+ }
 }
